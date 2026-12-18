@@ -34,10 +34,4 @@ I'm **A Chengren (阿诚仁)**, studying **Information Management at Peking Univ
 
 ---
 
-<div align="center">
-
-[![Profile views](https://komarev.com/ghpvc/?username=achengren&label=Profile%20views&color=7761cf&style=flat)](https://github.com/achengren)
-
 *Lifelong learning — one small step at a time.*
-
-</div>
