@@ -19,11 +19,8 @@ I'm **A Chengren (阿诚仁)**, studying **Information Management at Peking Univ
 
 - 🎓 **Peking University**, Department of Information Management — *2021.9 – Present*
 - 📍 **Beijing, China**
-- 🔭 Currently working on **data storytelling, academic tools, and information systems**
-- 🌱 Lifelong learner — reading, building, and sharing
 - 📝 Notes and reading records live on my [website](https://achengren.github.io/)
 - 📫 Reach me at **achengren@yeah.net** or **imachengren@stu.pku.edu.cn**
-- 💬 WeChat: **acr_goforpku**
 
 ---
 
