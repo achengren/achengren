@@ -33,3 +33,11 @@ I'm **A Chengren (阿诚仁)**, studying **Information Management at Peking Univ
 | **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white) |
 
 ---
+
+<div align="center">
+
+[![Profile views](https://komarev.com/ghpvc/?username=achengren&label=Profile%20views&color=7761cf&style=flat)](https://github.com/achengren)
+
+*Lifelong learning — one small step at a time.*
+
+</div>
